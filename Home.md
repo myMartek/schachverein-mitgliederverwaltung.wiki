@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Neues Zuhause:** Die App heißt jetzt **Verein+**. Aktuelle Anleitung: [github.com/myMartek/VereinPlus/wiki](https://github.com/myMartek/VereinPlus/wiki)
+
 ![Die Übersicht der Desktop-App](images/uebersicht.jpg)
 
 # Schachverein Mitgliederverwaltung
