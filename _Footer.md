@@ -1,0 +1,1 @@
+[Schachverein Mitgliederverwaltung](https://github.com/myMartek/schachverein-mitgliederverwaltung) · [Neueste Version](https://github.com/myMartek/schachverein-mitgliederverwaltung/releases/latest) · [iPhone-Beta](https://testflight.apple.com/join/TuswzVhd) · Fehler oder Wünsche: [Issues](https://github.com/myMartek/schachverein-mitgliederverwaltung/issues)
